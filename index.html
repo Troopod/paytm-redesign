@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paytm for Business – Landing Page Redesign Concept by Troopod</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ov:44px;color-scheme:light;--navy:#002970;--cyan:#00baf2;--blue:#0085fe;--ink:#101010;--body:#4a4a4a;--mute:#707070;--line:#e6eaf0;--tile:#f6f7f9;--tint:#eefbff;--hdr:72px;--wrap:1170px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.chev{width:7px;height:7px;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg);display:inline-block;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hdr{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--line)}
+.hdr .wrap{height:var(--hdr);display:flex;align-items:center;gap:30px}
+.hdr .logo{flex:none}.hdr .logo img{height:42px;width:auto;max-width:none}
+.nav{display:flex;gap:4px;flex:1;height:100%;font-size:15px;white-space:nowrap}
+.ni{position:relative;display:flex;align-items:center}
+.nb{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 12px;border-radius:30px;font-weight:500;transition:background .15s,color .15s}
+.nb:hover,.ni:hover .nb,.ni:focus-within .nb{background:var(--tile)}
+.nb[aria-current=page]{color:var(--navy);font-weight:600;background:var(--tint)}
+.nb .car{width:0;height:0;border:4px solid transparent;border-top-color:currentColor;margin-top:4px;opacity:.7}
+.dd{position:absolute;left:-8px;top:calc(100% - 8px);min-width:380px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 40px rgba(0,41,112,.12);padding:10px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .16s,transform .16s,visibility .16s}
+.ni:hover .dd,.ni:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.nav.shut .dd{opacity:0!important;visibility:hidden!important}
+.dd button{display:grid;grid-template-columns:48px 1fr;gap:2px 14px;align-items:center;width:100%;text-align:left;padding:9px 12px;border-radius:14px;white-space:normal}
+.dd button:hover,.dd button:focus-visible{background:var(--tile)}
+.dd img{grid-row:1/3;width:48px;height:48px;object-fit:contain;background:var(--tint);border-radius:10px;padding:5px}
+.dd b{font-size:15px;font-weight:600;align-self:end}
+.dd span{font-size:13px;color:var(--mute);line-height:1.35;align-self:start}
+.dd .all{display:flex;align-items:center;gap:8px;margin-top:4px;padding:11px 12px;border-top:1px solid var(--line);border-radius:0 0 14px 14px;font-size:14px;font-weight:600;color:var(--navy)}
+.auth{display:flex;gap:10px;flex:none;margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 17px;border-radius:30px;font-size:15px;font-weight:600;white-space:nowrap}
+.pill.ghost{background:var(--tint);border:1px solid #9fdcf5;color:var(--ink)}
+.pill.solid{background:var(--cyan);color:#fff}
+@media (max-width:1340px){.nb{padding:0 8px;font-size:14px}.hdr .wrap{gap:14px}.nav{gap:0}.pill{padding:0 13px;font-size:14px}}
+@media (max-width:1160px){.pill.ghost{display:none}}
+@media (max-width:1040px){
+  :root{--hdr:118px}
+  .hdr .wrap{height:auto;flex-wrap:wrap;gap:0 16px;padding-top:12px}
+  .nav{order:3;flex:0 0 100%;height:52px;overflow-x:auto;scrollbar-width:none;margin:0 -8px}.nav::-webkit-scrollbar{display:none}
+  .dd,.nb .car{display:none}
+}
+@media (max-width:420px){.pill.ghost{display:none}}
+</style>
+<header class="hdr"><i class="prog"></i>
+  <div class="wrap">
+    <a class="logo" href="#home" data-home aria-label="Paytm for Business home"><img src="img/business-logo.svg" alt="Paytm for Business"></a>
+    <nav class="nav" id="nav" aria-label="Primary"></nav>
+    <div class="auth">
+      <a class="pill ghost" href="https://dashboard.paytmpayments.com/login/" target="_blank" rel="noopener">Sign in <i class="chev"></i></a>
+      <a class="pill solid" href="https://business.paytm.com/p4b-app-download" target="_blank" rel="noopener">Sign up <i class="chev"></i></a>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{--iw:min(1230px,calc(100vw - 48px));--cut:calc(100% - var(--iw)*.2);max-width:1440px;margin:0 auto;background:linear-gradient(180deg,#f5f7fa 0,#f5f7fa var(--cut),transparent var(--cut)),linear-gradient(90deg,#0085fe,#00c6f0);text-align:center;padding:80px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(30px,4.1vw,46px);line-height:1.22;font-weight:700;letter-spacing:0;color:#1f1f1f;margin:0 auto 20px;max-width:780px}
+.hero p{font-size:clamp(15px,1.4vw,18px);line-height:1.56;color:#4a4a4a;max-width:780px;margin:0 auto 24px}
+.hero .hbtn .cta{height:auto;padding:16px 30px;border-radius:35px;font-size:18px;line-height:22px;font-weight:500;background:#002970}.hero .hbtn .cta:hover{background:#00b9f5}
+.cta{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 30px;border-radius:30px;background:var(--navy);color:#fff;font-size:17px;font-weight:600}
+.cta:hover{background:#01368f}
+.hbtn{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.cta.alt{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}.cta.alt:hover{background:var(--tint)}
+.hero picture img{margin:clamp(36px,7vw,104px) auto 0;width:var(--iw);max-width:100%;height:auto}
+</style>
+<style>
+.brands{max-width:1440px;margin:0 auto;background:linear-gradient(90deg,#0085fe,#00c6f0);padding:52px 0 104px;text-align:center;overflow:hidden}
+.brands h2{font-size:clamp(22px,2.6vw,36px);line-height:1.28;font-weight:600;color:#fff;max-width:800px;margin:0 auto 34px;padding:0 24px}
+.brands .mq{max-width:1290px;margin:0 auto;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent);mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent)}
+.brands ul{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:mq 60s linear infinite}
+.brands .mq:hover ul{animation-play-state:paused}
+.brands li{flex:none;margin:0 12px}
+.brands img{width:170px;height:80px;max-width:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (max-width:640px){.brands{padding:36px 0 84px}.brands img{width:128px;height:60px}.brands li{margin:0 8px}.brands .mq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}}
+@media (prefers-reduced-motion:reduce){.brands .mq{overflow-x:auto}}
+</style>
+<style>
+.fd{background:var(--tint);padding:60px 0 100px;scroll-margin-top:calc(var(--hdr) + 44px)}
+.fd h2{font-size:clamp(26px,3.3vw,44px);line-height:1.14;font-weight:600;letter-spacing:-.022em;margin:0 0 12px}
+#fbody{display:grid;place-items:center}
+.fintro{text-align:center;max-width:780px;animation:swap .45s ease both}
+.fintro .lead{margin-bottom:28px}
+.fan{display:flex;justify-content:center;align-items:flex-end;margin:0 0 34px;padding-top:8px}
+.fan .oi{position:relative;left:auto;top:auto;width:clamp(58px,16.5vw,132px);margin:0 clamp(1px,.5vw,6px);transform:translateY(var(--fy)) rotate(var(--fr));opacity:1;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.fan .oi:nth-child(1){--fr:-10deg;--fy:22px}.fan .oi:nth-child(2){--fr:-5deg;--fy:6px}.fan .oi:nth-child(3){--fr:0deg;--fy:0px;z-index:2}.fan .oi:nth-child(4){--fr:5deg;--fy:6px}.fan .oi:nth-child(5){--fr:10deg;--fy:22px}
+.fintro:hover .fan .oi:nth-child(1){transform:translate(-10px,14px) rotate(-13deg)}.fintro:hover .fan .oi:nth-child(2){transform:translate(-4px,0) rotate(-6deg)}.fintro:hover .fan .oi:nth-child(3){transform:translateY(-10px)}.fintro:hover .fan .oi:nth-child(4){transform:translate(4px,0) rotate(6deg)}.fintro:hover .fan .oi:nth-child(5){transform:translate(10px,14px) rotate(13deg)}
+.fd{position:relative;overflow:hidden}
+.fd .wrap{position:relative}
+.qcard{width:min(760px,100%);background:#fff;border-radius:30px;padding:30px 34px 28px;box-shadow:0 24px 60px rgba(0,41,112,.12)}
+.qcard.fwd{animation:qin .5s cubic-bezier(.2,.7,.2,1) both}.qcard.bwd{animation:qback .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes qin{from{opacity:0;transform:translateX(60px) rotate(2deg) scale(.97)}to{opacity:1;transform:none}}
+@keyframes qback{from{opacity:0;transform:translateX(-60px) rotate(-2deg) scale(.97)}to{opacity:1;transform:none}}
+.qtop{display:flex;align-items:center;gap:16px;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:22px}
+.qtop i{flex:1;height:4px;border-radius:4px;background:#e6ebf2;position:relative;overflow:hidden}
+.qtop i::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,var(--blue),var(--cyan));transform-origin:0 50%;transform:scaleX(var(--q));animation:qbar .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes qbar{from{transform:scaleX(calc(var(--q) - .25))}}
+.qcard h3{font-size:clamp(22px,2.4vw,30px);line-height:1.2;font-weight:600;letter-spacing:-.018em;margin:0 0 6px}
+.qsub{margin:0;color:var(--mute);font-size:14px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 22px}
+.qopts.n3{grid-template-columns:1fr 1fr 1fr}
+.qopt{display:flex;align-items:center;gap:14px;text-align:left;min-height:68px;padding:12px 18px 12px 12px;border-radius:18px;border:1.5px solid #dbe2ec;background:#fff;font-size:15px;font-weight:600;line-height:1.3;transition:border-color .15s,background .15s,transform .2s,box-shadow .2s;animation:swap .4s ease both;animation-delay:var(--d)}
+.qopt em{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:var(--tint);color:var(--navy);font-style:normal;font-size:14px;font-weight:700;transition:background .15s,color .15s}
+.qopt:hover{border-color:var(--cyan);transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,41,112,.09)}
+.qopt[aria-pressed=true]{border-color:var(--navy);background:var(--tint)}.qopt[aria-pressed=true] em{background:var(--navy);color:#fff}
+.qfoot{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.qfoot>button:not(.cta){font-size:14px;font-weight:600;color:var(--mute)}.qfoot>button:not(.cta):hover{color:var(--ink)}
+.qfoot .cta{height:46px;font-size:15px;padding:0 22px}
+.qcard .fr{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:8px;background:none;border-radius:0}
+@media (max-width:640px){.qcard{padding:22px 20px;border-radius:22px}.qopts,.qopts.n3{grid-template-columns:1fr}#fbody{min-height:0}}
+.fd .lead{margin:0 0 26px;color:var(--body)}
+.fdg{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:stretch}
+.fq{background:#fff;border-radius:24px;padding:26px 28px}
+.fq fieldset{border:0;margin:0 0 20px;padding:0}.fq fieldset:last-of-type{margin-bottom:0}
+.fq legend{padding:0;margin-bottom:10px;font-size:15px;font-weight:600}
+.fq legend i{font-style:normal;color:var(--mute);font-weight:500;margin-right:8px}
+.fq legend small{font-size:13px;font-weight:400;color:var(--mute);margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{height:38px;padding:0 16px;border-radius:30px;border:1.5px solid #cfd8e3;font-size:14px;font-weight:500;background:#fff;transition:border-color .15s,background .15s,color .15s}
+.chip:hover{border-color:var(--navy)}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.fr h3{font-size:18px;font-weight:700;margin:0 0 4px}
+.fr .sub{font-size:14px;color:var(--mute);margin:0 0 14px}
+
+.fr li{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;background:var(--tile);border-radius:16px;padding:9px 14px 9px 9px;animation:swap .25s ease both}
+.fr li img{width:52px;height:52px;object-fit:contain;background:#fff;border-radius:12px;padding:5px}
+.fr li b{display:block;font-size:15px;font-weight:600}
+.fr li span{font-size:13px;color:var(--body);line-height:1.35}
+.fr li button{font-size:13.5px;font-weight:600;color:var(--navy);display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.fr li button:hover{color:var(--blue)}
+.fr .empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--mute);font-size:15px;gap:14px;min-height:220px}
+.fr .empty img{width:150px;opacity:.9}
+.fr .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:auto;padding-top:16px}
+.fr .foot .cta{height:44px;font-size:15px;padding:0 22px}
+.fr .foot button{font-size:13.5px;font-weight:600;color:var(--mute)}.fr .foot button:hover{color:var(--ink)}
+@media (max-width:980px){.fdg{grid-template-columns:1fr}}
+@media (max-width:640px){.fd{padding:32px 0 36px}.fq,.fr{padding:20px;border-radius:20px}.fr li{grid-template-columns:44px 1fr}.fr li img{width:44px;height:44px}.fr li button{grid-column:2;justify-self:start}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.hdr{transition:box-shadow .2s}.hdr.scrolled{box-shadow:0 1px 0 var(--line),0 8px 24px rgba(0,41,112,.06)}
+.seg{display:inline-flex;gap:4px;padding:5px;border-radius:40px;background:var(--tile)}
+.seg button{height:40px;padding:0 20px;border-radius:30px;font-size:15px;font-weight:600;color:var(--mute);transition:background .2s,color .2s,box-shadow .2s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-selected=true]{background:#fff;color:var(--navy);box-shadow:0 2px 8px rgba(0,41,112,.10)}
+h2.big{font-size:clamp(26px,3.3vw,44px);line-height:1.14;font-weight:600;letter-spacing:-.022em;max-width:860px;margin:22px 0 30px}
+.gbody.swap,#wh.swap{animation:swap .45s ease both}
+.bento{grid-template-columns:repeat(4,1fr);grid-auto-rows:246px;grid-auto-flow:dense;gap:16px}
+.bento .card{min-height:0;border-radius:24px;padding:22px 22px 20px;overflow:hidden;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .15s,background .15s}
+.bento .card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,41,112,.10);border-color:transparent}
+.bento .card .ph{transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-origin:bottom right}
+.bento .card:hover .ph{transform:scale(1.06)}
+.bento .card[aria-expanded=true]{border-color:var(--cyan)}
+.bento .card[aria-expanded=true]::after{display:none}
+.bento .card:not(.big) .tx{font-size:13.5px;line-height:1.4}.bento .card:not(.big) .tx b{font-size:16.5px;line-height:1.25}.bento .card:not(.big) .ph{width:78px;height:108px}.bento .card:not(.big) .lg{height:30px}.bento .card:not(.big) .lg img{max-height:30px;max-width:130px}
+h2.big i,.trust h2 i,.fd h2 i{font-style:normal;color:var(--blue)}
+.card.big{grid-column:span 2;grid-row:span 2;padding:34px 34px 30px;background:linear-gradient(155deg,#dff4fd 0%,#f1fbff 55%,#f6f7f9 100%)}
+.bento.flip .card.big{grid-column:3/5;grid-row:1/3}
+.card.big .lg{height:46px}.card.big .lg img{max-height:46px;max-width:230px}
+.card.big .tx{font-size:17px;max-width:250px}.card.big .tx b{font-size:30px;letter-spacing:-.02em;line-height:1.15;margin-bottom:8px}
+.card.big .ph{width:250px;height:340px}
+.card.big .qv{font-size:15px;margin-top:14px}
+.card.lone{grid-column:span 2}
+@media (min-width:641px){.bento.b2{grid-template-columns:1fr 1fr}.bento.b3{grid-template-columns:repeat(3,1fr)}.bento .card.lone:not(.big) .ph{width:120px;height:150px}.bento .card.lone:not(.big) .tx{font-size:15px;max-width:300px}.bento .card.lone:not(.big) .tx b{font-size:20px}}
+@media (max-width:980px){.bento{grid-template-columns:1fr 1fr}.bento.flip .card.big{grid-column:1/3;grid-row:auto/span 2}.bento .bn{grid-column:1/-1}}
+.cbar{position:sticky;top:var(--hdr);height:0;z-index:30}
+.cbar .in{position:absolute;left:0;right:0;top:0;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transform:translateY(-100%);opacity:0;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .25s}
+.cbar.on .in{transform:none;opacity:1}
+.prog{position:absolute;left:0;right:0;bottom:-2px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));transform-origin:0 50%;transform:scaleX(var(--sp,0))}
+/* stacked panels: each section slides over the one before it */
+.pnl{position:relative;border-radius:var(--ov) var(--ov) 0 0;margin-top:calc(var(--ov)*-1);box-shadow:0 -22px 60px rgba(0,41,112,.08);overflow-x:clip;background:#fff}
+.sec.pnl{padding-bottom:84px}
+.pnl.alt{background:var(--tile)}.pnl.alt .bento .card:not(.big){background:#fff}
+.pnl>.wrap{transform-origin:50% 100%;transform:scale(var(--ps,1));opacity:var(--po,1)}
+/* pinned scenes */
+.pin{height:calc(100vh + var(--len)*100vh);height:calc(100svh + var(--len)*100svh)}
+.stick{position:sticky;top:var(--hdr);height:calc(100vh - var(--hdr));height:calc(100svh - var(--hdr));overflow:hidden}
+.orbit .stick{display:grid;place-items:center}
+.oh{position:relative;z-index:2;max-width:660px;margin:0;padding:0 24px;text-align:center;font-size:clamp(21px,min(5.2vh,6.6vw),46px);line-height:1.14;font-weight:600;letter-spacing:-.022em;opacity:var(--ho,1);transform:scale(var(--hs,1))}
+.oh i{font-style:normal;color:var(--blue)}
+.oi{position:absolute;left:50%;top:50%;width:clamp(62px,min(20vh,22vw),172px);aspect-ratio:1/1.2;display:flex;flex-direction:column;background:#fff;border-radius:clamp(16px,2.6vh,26px);padding:clamp(5px,1vh,9px);box-shadow:0 20px 48px rgba(0,41,112,.15),0 0 0 1px rgba(0,41,112,.05);transform:translate(-50%,-50%) translate(var(--x,0px),var(--y,0px)) scale(var(--s,1)) rotate(var(--r,0deg));opacity:var(--o,1);z-index:var(--z,1);will-change:transform}
+.oi .op{position:relative;flex:1;min-height:0;border-radius:clamp(11px,1.9vh,18px);background:linear-gradient(160deg,#dff4fd,#f4fbff);overflow:hidden}
+.oi .op img{position:absolute;left:12%;top:12%;width:76%;height:88%;object-fit:contain;object-position:50% 100%}
+.oi b{flex:none;padding:clamp(5px,1vh,9px) 2px clamp(1px,.4vh,4px);text-align:center;font-size:clamp(10.5px,1.75vh,14px);font-weight:600;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.core{position:absolute;left:50%;top:50%;width:clamp(64px,min(19vh,28vw),220px);aspect-ratio:1;display:grid;place-items:center;border-radius:30%;background:#fff;box-shadow:0 24px 60px rgba(0,41,112,.18),0 0 0 1px rgba(0,41,112,.06);transform:translate(-50%,-50%) scale(var(--cs,0)) rotate(calc((1 - var(--cs,0))*-120deg));opacity:var(--cs,0);z-index:6;margin-top:calc(var(--cs,0)*var(--lift,0px))}
+.core img{width:62%}
+
+.oend{position:absolute;left:0;right:0;top:0;bottom:var(--ov);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,3vh,36px);padding:10px 16px;z-index:5;pointer-events:none}
+.ospace{flex:none;width:clamp(64px,min(19vh,28vw),220px);aspect-ratio:1}
+.orow{flex:none;width:min(1240px,100%);display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(6px,1vw,14px)}
+.orow button{display:flex;flex-direction:column;align-items:center;gap:clamp(4px,.9vh,8px);opacity:var(--fo,0);transform:translateY(calc((1 - var(--fo,0))*(36px + var(--i)*9px)));pointer-events:auto}
+.orow span{width:100%;max-width:clamp(40px,12.5vh,136px);aspect-ratio:1;border-radius:22%;background:#fff;position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
+.orow button:hover span{transform:translateY(-5px);box-shadow:0 14px 28px rgba(0,41,112,.14)}
+.orow img{position:absolute;left:14%;top:14%;width:72%;height:86%;object-fit:contain;object-position:50% 100%}
+.orow b{font-size:clamp(10px,1.7vh,15.5px);font-weight:600;line-height:1.2;text-align:center;color:#fff}
+.ofin{flex:none;width:min(680px,100%);text-align:center;transform:translateY(calc((1 - var(--fo,0))*34px));opacity:var(--fo,0);pointer-events:auto}
+.ofin p{margin:0 0 clamp(8px,2vh,20px);font-size:clamp(13px,2.3vh,22px);line-height:1.45;color:#fff}
+.ofin .cta{background:#fff;color:var(--navy);height:clamp(38px,6.2vh,52px);font-size:clamp(14px,2.2vh,17px)}.ofin .cta:hover{background:var(--tint)}
+.orbit .stick::before{content:"";position:absolute;inset:0;background:linear-gradient(127deg,#0085fe .45%,#00c6f0 99%);clip-path:circle(calc(var(--cs,0)*135%) at 50% calc(50% + var(--lift,0px)));pointer-events:none}
+
+.oh::before{content:"";position:absolute;inset:-28% -14%;z-index:-1;background:radial-gradient(closest-side,rgba(255,255,255,.96) 55%,rgba(255,255,255,0));pointer-events:none}
+.wgrid{display:grid;grid-template-columns:1fr 300px minmax(340px,430px);gap:28px;align-items:start;height:100%;padding-top:clamp(40px,6vh,64px);padding-bottom:calc(var(--ov) + clamp(18px,3vh,36px))}
+.wgrid>*{height:min(100%,780px);min-width:0}
+@media (min-width:960px) and (max-width:1240px){.wgrid{grid-template-columns:minmax(0,1fr) 220px minmax(300px,380px);gap:18px}.wl .segs span{padding:0 11px;font-size:13px}.pl{padding:0 18px;font-size:14px}}
+.wl{padding-top:clamp(12px,5vh,56px)}
+.wl h2.big{margin:18px 0 22px;font-size:clamp(24px,4.6vh,40px);max-width:420px}
+.wl .segs{display:inline-flex;gap:4px;padding:5px;border-radius:40px;background:#fff}
+.wl .segs span{white-space:nowrap;height:38px;padding:0 13px;border-radius:30px;font-size:14px;font-weight:600;color:var(--mute);display:inline-flex;align-items:center;transition:background .3s,color .3s}
+.wl .segs span.on{background:var(--navy);color:#fff}
+.wl .cnt{font-size:14px;color:var(--mute);font-weight:500;display:flex;align-items:center;gap:12px}.wl .cnt b{font-size:34px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.wl .cnt u{flex:0 0 120px;height:3px;border-radius:3px;background:#dfe5ee;position:relative;overflow:hidden;text-decoration:none}.wl .cnt u::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transform-origin:0 50%;transform:scaleX(var(--wp2,0))}
+.arc{position:relative}
+.pl{position:absolute;left:0;top:50%;display:flex;align-items:center;gap:12px;height:52px;padding:0 24px;border-radius:40px;background:#fff;box-shadow:0 8px 22px rgba(0,41,112,.09);font-size:15px;font-weight:600;white-space:nowrap;transform:translate(var(--cx,0px),-50%) translate(var(--x,0px),var(--y,0px)) scale(var(--s,1));opacity:var(--o,1);transition:background .3s,color .3s;will-change:transform}
+.pl img{width:42px;height:42px;border-radius:50%;background:var(--tint);object-fit:contain;padding:5px}
+.pl.on{background:var(--navy);color:#fff}
+.wcards{position:relative}
+.wc{position:absolute;inset:0;display:flex;flex-direction:column;background:#fff;border-radius:30px;padding:22px 26px 26px;box-shadow:0 24px 60px rgba(0,41,112,.12);transform:translateY(var(--y,0px)) scale(var(--s,1)) rotate(var(--r,0deg));opacity:var(--o,0);will-change:transform}
+.wc .pic{position:relative;flex:1;min-height:0;background:linear-gradient(155deg,#dff4fd,#f4fbff);border-radius:20px;margin-bottom:18px;padding:14px}
+.wc .pic img{position:absolute;inset:16px;width:calc(100% - 32px);height:calc(100% - 32px);object-fit:contain}
+.wc h3{font-size:24px;font-weight:700;letter-spacing:-.015em;margin:0 0 4px}.wc p{margin:0 0 16px;color:var(--body);font-size:15px}
+.wc .cta{height:46px;font-size:15px;padding:0 22px;align-self:flex-start}
+/* scroll-driven pieces */
+.hero picture{display:block;perspective:1500px}
+.hero picture img{animation:rise 1s .22s cubic-bezier(.2,.7,.2,1) both}
+.hero h1,.hero p,.hero .hbtn{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.hero p{animation-delay:.08s}.hero .hbtn{animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+[data-words].ready .w{transition:opacity .45s ease,filter .45s ease}
+[data-words].ready .w:not(.on){opacity:.32}
+.bento>*{transform:translate3d(var(--tx,0px),calc(var(--ty,0px) + var(--lift,0px)),0) scale(var(--sc,1)) rotate(var(--rot,0deg));opacity:var(--op,1)}
+.bento .card{transition:transform .28s cubic-bezier(.2,.7,.2,1),opacity .28s,box-shadow .25s,border-color .15s,background .15s!important}
+.bento .bn{transition:transform .28s cubic-bezier(.2,.7,.2,1),opacity .28s}
+.bento .card:hover{--lift:-5px;transform:translate3d(var(--tx,0px),calc(var(--ty,0px) + var(--lift,0px)),0) scale(var(--sc,1)) rotate(var(--rot,0deg))!important}
+.bento .card::before,.trust li::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(0,186,242,.20),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.bento .card:hover::before,.trust li:hover::before{opacity:1}
+.trust li{position:relative;overflow:hidden}
+.sec.dark{color:#fff;background:radial-gradient(900px 520px at 85% -10%,rgba(0,186,242,.38),transparent 62%),radial-gradient(700px 480px at 0% 110%,rgba(0,133,254,.45),transparent 60%),linear-gradient(160deg,#00143d,#002970 55%,#01368f);overflow:hidden}
+.sec.dark::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.4px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.sec.dark .orb{position:absolute;width:420px;height:420px;border-radius:50%;left:calc(8% + var(--dp,0)*62%);top:calc(70% - var(--dp,0)*70%);background:radial-gradient(circle,rgba(0,198,240,.55),transparent 65%);filter:blur(30px);pointer-events:none}
+.sec.dark .wrap{position:relative}
+.sec.dark .fcard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff}
+.sec.dark .fcard h2 .t2{color:#7fdcff}
+.sec.dark .fcard .cta{background:#fff;color:var(--navy)}.sec.dark .fcard .cta:hover{background:var(--tint)}
+.sec.dark .fcard{grid-template-columns:1fr 210px;align-items:center}
+.sec.dark .fcard img{width:210px;height:200px;max-height:none;object-fit:contain;clip-path:inset(0 0 calc((1 - var(--wp,1))*100%) 0 round 14px);transform:translateY(calc((1 - var(--wp,1))*24px))}
+.app .phone{transform:translateY(calc(var(--ap,0)*-46px))}
+@media (prefers-reduced-motion:reduce){.hero picture img,.bento>*,.app .phone,.pnl>.wrap{transform:none!important;opacity:1!important}}
+
+
+.sec{padding:68px 0 12px;scroll-margin-top:calc(var(--hdr) + 44px)}
+.sec:last-child{padding-bottom:72px}
+.bn{width:100%;height:100%;min-height:212px;object-fit:cover;border-radius:20px;background:var(--tile)}
+.bn.wide{height:230px;min-height:0;border-radius:24px;margin-bottom:18px}
+.bn.span2{grid-column:span 2}
+.fgridx{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fcard{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}.fcard:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,41,112,.12)}
+.fcard{display:grid;grid-template-columns:1fr 200px;gap:20px;align-items:center;background:var(--tile);border-radius:28px;padding:38px 28px 38px 38px;scroll-margin-top:calc(var(--hdr) + 60px)}
+.fcard h2{letter-spacing:-.015em;font-size:26px;line-height:1.22;font-weight:700;margin:0 0 18px}
+.fcard h2 .t2{display:block;color:var(--mute);font-weight:600}
+.fcard .fl{font-size:15px;gap:10px;margin-bottom:24px}
+.fcard .cta{height:46px;font-size:15px;padding:0 24px}
+.fcard img{width:190px;max-height:230px;object-fit:contain;border-radius:14px}
+@media (max-width:980px){.fgridx{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr}.bento.flip .card.big{grid-column:1/3;grid-row:auto/span 2}.bento .bn{grid-column:1/-1}.bn.span2{grid-column:1/-1}}
+@media (max-width:640px){.fcard{grid-template-columns:1fr;padding:24px}.fcard img{width:100%;max-height:200px}.bn.wide{height:150px}.sec{padding-top:44px}}
+.tabs{display:flex;gap:34px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;height:58px;font-size:15px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;white-space:nowrap;transition:color .15s,border-color .15s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected=true]{color:var(--navy);border-bottom-color:var(--cyan)}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;list-style:none;margin:0;padding:12px 0;font-size:13px;color:var(--mute)}
+.crumbs li{display:flex;align-items:center;gap:8px}
+.crumbs li+li::before{content:"";width:5px;height:5px;border-right:1.5px solid #a9b0bb;border-top:1.5px solid #a9b0bb;transform:rotate(45deg)}
+.crumbs button:hover,.crumbs a:hover{color:var(--blue);text-decoration:underline}
+.crumbs [aria-current]{color:var(--ink);font-weight:600}
+.panel{padding:20px 0 56px;min-height:600px}
+.panel.swap{animation:swap .28s ease both}
+@keyframes swap{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.phead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin:0 0 22px}
+.phead h2{font-size:clamp(26px,2.6vw,34px);line-height:1.2;font-weight:700;margin:0 0 6px}
+.phead p{margin:0;color:var(--body);font-size:16px;max-width:640px}
+.phead .hint{flex:none;font-size:13px;color:var(--mute);padding-bottom:3px}
+.cards{display:grid;gap:18px}
+.cards.n4{grid-template-columns:repeat(4,1fr)}.cards.n3{grid-template-columns:repeat(3,1fr)}.cards.n2{grid-template-columns:repeat(2,1fr)}
+.card{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto;gap:6px 10px;text-align:left;background:var(--tile);border:1.5px solid transparent;border-radius:20px;padding:20px 20px 18px;min-height:212px;transition:border-color .15s,background .15s}
+.card:hover{border-color:#bfe9f9}
+.card[aria-expanded=true]{background:#fff;border-color:var(--cyan)}
+.card[aria-expanded=true]::after{content:"";position:absolute;left:50%;bottom:-11px;width:18px;height:18px;margin-left:-9px;background:#fff;border-right:1.5px solid var(--cyan);border-bottom:1.5px solid var(--cyan);transform:rotate(45deg)}
+.card .lg{grid-column:1/-1;height:34px;display:flex;align-items:center}
+.card .lg img{max-height:34px;max-width:150px;width:auto}
+.card .tx{align-self:end;font-size:14px;line-height:1.45;color:var(--body)}
+.card .tx b{display:block;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:3px}
+.card .ph{grid-row:2/4;grid-column:2;align-self:end;width:86px;height:118px;object-fit:contain;object-position:bottom right}
+.card .qv{grid-column:1;display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;font-weight:600;color:var(--navy)}
+.card .qv .chev{transform:rotate(135deg);margin-top:-4px;transition:transform .15s}
+.card[aria-expanded=true] .qv .chev{transform:rotate(-45deg);margin-top:4px}
+.slot:not(:empty){margin-top:20px}
+.slot>*{animation:swap .25s ease both}
+.banner{width:100%;height:300px;object-fit:cover;border-radius:24px;background:var(--tile)}
+.ov{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center;min-height:300px;border:1.5px solid var(--cyan);border-radius:24px;padding:22px 36px 22px 22px;background:#fff}
+.ov .pic{align-self:stretch;display:flex;align-items:center;justify-content:center;background:var(--tint);border-radius:16px;padding:16px}
+.ov .pic img{max-height:222px;width:auto;object-fit:contain}
+.ov .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.ov h3{font-size:26px;line-height:1.2;font-weight:700;margin:0 0 4px}
+.ov .tag{margin:0 0 16px;color:var(--body);font-size:16px}
+.ov .x{flex:none;width:34px;height:34px;border-radius:50%;background:var(--tile);position:relative}
+.ov .x:hover{background:#e9edf2}
+.ov .x::before,.ov .x::after{content:"";position:absolute;left:10px;top:16px;width:14px;height:2px;background:#333;transform:rotate(45deg)}
+.ov .x::after{transform:rotate(-45deg)}
+.pts{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;font-size:14.5px;color:var(--ink)}
+.pts li,.fl li{position:relative;padding-left:26px}
+.pts li::before,.fl li::before{content:"";position:absolute;left:2px;top:4px;width:11px;height:6px;border-left:2px solid var(--cyan);border-bottom:2px solid var(--cyan);transform:rotate(-45deg)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.acts .cta{height:46px;font-size:15px;padding:0 24px}
+.acts .lnk{font-size:14px;font-weight:600;color:var(--navy);display:inline-flex;align-items:center;gap:8px}
+.acts .lnk:hover{color:var(--blue)}
+.feat{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;margin-top:8px;min-height:500px}
+.feat h2{font-size:clamp(26px,2.6vw,34px);line-height:1.2;font-weight:700;margin:0 0 22px}
+.feat h2 span{display:block;color:var(--mute);font-weight:600}
+.fl{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:14px;font-size:16px}
+.fl li::before{top:6px}
+.feat .shot{border-radius:24px;max-height:520px;width:auto;margin:0 auto}
+.feat .shot.code{border-radius:20px;max-height:500px}
+@media (max-width:980px){
+  .cards.n4{grid-template-columns:repeat(2,1fr)}.cards.n3{grid-template-columns:1fr}
+  .ov{grid-template-columns:220px 1fr;gap:24px;padding-right:22px}.pts{grid-template-columns:1fr}
+  .feat{grid-template-columns:1fr;gap:28px}.phead .hint{display:none}
+}
+@media (max-width:640px){
+  .tabs{gap:24px}.panel{min-height:0;padding-bottom:40px}
+  .cards.n4,.cards.n2{grid-template-columns:1fr}.card{min-height:0}.card .ph{width:78px;height:100px}
+  .card[aria-expanded=true]::after{display:none}
+  .cards>.slot{grid-column:1/-1;margin-top:0}.banner{height:170px;border-radius:18px}
+  .ov{grid-template-columns:1fr;padding:18px;min-height:0}.ov .pic img{max-height:160px}.ov h3{font-size:22px}
+}
+</style>
+<div id="stage">
+<section class="hero" id="home">
+  <div class="wrap">
+    <h1>Payments infrastructure &amp; growth tools to power your business</h1>
+    <p>Grow your business with Paytm for Business. Open a merchant account, accept digital payments and log in to manage settlements, QR codes and your Soundbox.</p>
+    <div class="hbtn"><a class="cta" href="https://business.paytm.com/p4b-app-download" target="_blank" rel="noopener">Become a Paytm Merchant <i class="chev"></i></a></div>
+    <picture><img src="img/banner-pwe-2068.webp" width="2552" height="952" alt="Paytm for Business dashboard, app and in-store payment devices"></picture>
+  </div>
+</section>
+
+<section class="brands" aria-label="Customers">
+  <h2>From startups to brands, driving growth for all types of businesses like yours</h2>
+  <div class="mq"><ul><li><img src="img/logo1.svg" alt="bb daily" width="170" height="80"></li><li><img src="img/logo2.svg" alt="Uber" width="170" height="80"></li><li><img src="img/logo3.svg" alt="Swiggy" width="170" height="80"></li><li><img src="img/logo4.svg" alt="Rapido" width="170" height="80"></li><li><img src="img/logo5.svg" alt="Zomato" width="170" height="80"></li><li><img src="img/logo6.svg" alt="Grofers" width="170" height="80"></li><li><img src="img/logo7.svg" alt="ICICI Lombard" width="170" height="80"></li><li><img src="img/logo8.svg" alt="Jio" width="170" height="80"></li><li><img src="img/logo4.svg" alt="Rapido" width="170" height="80"></li><li><img src="img/logo10.svg" alt="Myntra" width="170" height="80"></li><li><img src="img/logo11.svg" alt="Flipkart" width="170" height="80"></li><li><img src="img/logo12.svg" alt="Airtel" width="170" height="80"></li><li><img src="img/logo13.svg" alt="Vi" width="170" height="80"></li><li><img src="img/logo14.svg" alt="Urban Company" width="170" height="80"></li><li><img src="img/logo15.svg" alt="AJIO" width="170" height="80"></li><li><img src="img/logo16.svg" alt="Medlife" width="170" height="80"></li><li><img src="img/logo17.svg" alt="Netmeds" width="170" height="80"></li><li><img src="img/logo18.svg" alt="Lenskart" width="170" height="80"></li><li><img src="img/logo19.svg" alt="PharmEasy" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo1.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo2.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo3.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo4.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo5.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo6.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo7.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo8.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo4.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo10.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo11.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo12.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo13.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo14.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo15.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo16.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo17.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo18.svg" alt="" width="170" height="80"></li><li aria-hidden='true'><img src="img/logo19.svg" alt="" width="170" height="80"></li></ul></div>
+</section>
+
+<main id="view"></main>
+
+<style>
+.trust{padding:68px 0 72px}
+.trust h2{font-size:clamp(26px,3.3vw,44px);font-weight:600;letter-spacing:-.022em;text-align:center;margin:0 0 40px}
+.trust ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.trust li{font-size:14px;color:var(--body);line-height:1.5;background:var(--tile);border-radius:20px;padding:24px 20px;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}.trust li:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,41,112,.08)}
+.trust img{height:44px;width:auto;margin-bottom:14px}
+.trust b{display:block;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:6px}
+@media (max-width:980px){.trust ul{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.trust ul{grid-template-columns:1fr}}
+</style>
+<section class="trust pnl">
+  <div class="wrap">
+    <h2>Built for Growth. <i>Backed by Trust.</i></h2>
+    <ul>
+      <li><img src="img/reach-pwe-2068.svg" alt=""><b>Massive Reach</b>Reach 50 crore+ Paytm users and generate new leads for your business.</li>
+      <li><img src="img/growth-pwe-2068.svg" alt=""><b>Growth Ready</b>Adaptable payment solutions to growing size &amp; requirements of your business.</li>
+      <li><img src="img/financial-pwe-2068.svg" alt=""><b>Financial Safety</b>Get Shop Insurance &amp; Business Loan to secure your business. Cover your health &amp; life.</li>
+      <li><img src="img/support-pwe-2068.svg" alt=""><b>24/7 Support</b>Round-the-clock AI chat support to keep your business running smoothly.</li>
+      <li><img src="img/security-pwe-2068.svg" alt=""><b>Super Security</b>Protect your business &amp; your customers with fail-proof and fraud-free payments.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.app{padding:72px 0 0}
+.app .box{display:grid;grid-template-rows:250px;grid-template-columns:auto 1fr auto;align-items:center;gap:48px;background:linear-gradient(127deg,#0085fe .45%,#00c6f0 99%);border-radius:24px;padding:0 56px;height:250px;overflow:hidden;color:#fff}
+.app .qr{display:flex;align-items:center;gap:22px}
+.app .qr>img{width:132px;height:132px;border-radius:12px;background:#fff;padding:8px}
+.app .lg{height:76px;width:auto;margin:0 0 2px -12px}
+.app p{margin:0;font-size:20px;font-weight:600;line-height:1.3}
+.app .stores{justify-self:center}
+.app .stores p{font-size:15px;font-weight:500;margin-bottom:12px}
+.app .stores div{display:flex;gap:12px}
+.app .stores img{height:42px;width:auto}
+.app .phone{align-self:start;width:200px;max-width:none;margin-top:26px}
+@media (max-width:980px){.app .box{grid-template-columns:1fr 1fr;padding:0 28px;gap:24px}.app .phone{display:none}}
+@media (max-width:640px){.app .box{grid-template-columns:1fr;grid-template-rows:auto;height:auto;padding:28px 24px}.app .qr>img{display:none}.app .stores{justify-self:start}}
+</style>
+<section class="app" aria-label="Download the app">
+  <div class="wrap">
+    <div class="box">
+      <div class="qr">
+        <img src="img/qr-pwe-2068.webp" alt="QR code to download the Paytm for Business app">
+        <div><img class="lg" src="img/paytm-logo-pwe-2068.svg" alt="Paytm"><p>Scan the QR Code to<br>download the App</p></div>
+      </div>
+      <div class="stores">
+        <p>Download directly from App &amp; Play Store</p>
+        <div>
+          <a href="https://b.paytm.me" target="_blank" rel="noopener"><img src="img/app-store-pwe-2068.svg" alt="Download on the App Store"></a>
+          <a href="https://b.paytm.me" target="_blank" rel="noopener"><img src="img/play-store-pwe-2068.svg" alt="Get it on Google Play"></a>
+        </div>
+      </div>
+      <img class="phone" src="img/mobile-pwe-2068.webp" alt="">
+    </div>
+  </div>
+</section>
+
+
+<style>
+.ftr{padding:48px 0 28px;font-size:13.5px;color:var(--body)}
+.ftr .top{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.ftr .top img{height:40px;width:auto}
+.ftr .top p{margin:0;font-size:14px;max-width:420px;text-align:right}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:28px}
+.fgrid h3{font-size:13px;font-weight:700;color:var(--ink);margin:0 0 10px;letter-spacing:.01em}
+.fgrid ul{list-style:none;margin:0 0 20px;padding:0}
+.fgrid ul.two{columns:2;column-gap:24px}
+.fgrid li{padding:3px 0;break-inside:avoid}
+.fgrid a:hover{color:var(--blue)}
+.seo{border-top:1px solid var(--line);margin-top:8px}
+.seo summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;padding:16px 0;font-size:14px;font-weight:600;color:var(--ink)}
+.seo summary::-webkit-details-marker{display:none}
+.seo summary .chev{transform:rotate(135deg);transition:transform .15s}
+.seo[open] summary .chev{transform:rotate(-45deg)}
+.seo .txt{columns:2;column-gap:48px;font-size:13px;line-height:1.65;padding-bottom:20px}
+.seo .txt p{margin:0 0 10px;break-inside:avoid}
+.seo .txt h4{font-size:14px;color:var(--ink);margin:14px 0 8px}
+.seo .txt a{color:var(--blue)}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--mute)}
+@media (max-width:980px){.fgrid{grid-template-columns:1fr 1fr}.seo .txt{columns:1}.ftr .top{flex-direction:column;align-items:flex-start}.ftr .top p{text-align:left}}
+</style>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
+      <a href="#home" data-home><img src="img/footer-logo.svg" alt="Paytm for Business"></a>
+      <p>360-degree payments tech solutions that help you at every step of your business.</p>
+    </div>
+    <div class="fgrid"><div><h3>Accept Payments · Online</h3><ul class="two"><li><a href="https://www.paytmpayments.com/payment-gateway" target="_blank" rel="noopener">Payment Gateway</a></li><li><a href="https://www.paytmpayments.com/js-checkout" target="_blank" rel="noopener">JavaScript Checkout</a></li><li><a href="https://www.paytmpayments.com/custom-ui-sdk" target="_blank" rel="noopener">Custom Checkout</a></li><li><a href="https://www.paytmpayments.com/all-in-one-sdk" target="_blank" rel="noopener">All-In-One SDK</a></li><li><a href="https://www.paytmpayments.com/payment-link" target="_blank" rel="noopener">Payment Link</a></li><li><a href="https://www.paytmpayments.com/subscriptions" target="_blank" rel="noopener">Subscriptions</a></li><li><a href="https://www.paytmpayments.com/international-merchants" target="_blank" rel="noopener">International Merchant</a></li><li><a href="https://business.paytm.com/settlement" target="_blank" rel="noopener">Settlements</a></li><li><a href="https://www.paytmpayments.com/instant-refunds" target="_blank" rel="noopener">Refunds</a></li><li><a href="https://www.paytmpayments.com/express-payments" target="_blank" rel="noopener">Express Payments</a></li><li><a href="https://www.paytmpayments.com/large-payment-collection" target="_blank" rel="noopener">Large Payment Collections</a></li><li><a href="https://www.paytmpayments.com/upi" target="_blank" rel="noopener">UPI Payments</a></li><li><a href="https://www.paytmpayments.com/bank-offer" target="_blank" rel="noopener">Bank Offers</a></li><li><a href="https://www.paytmpayments.com/paytm-assist" target="_blank" rel="noopener">Paytm Assist</a></li><li><a href="https://business.paytm.com/dynamic-qr" target="_blank" rel="noopener">Dynamic QR</a></li><li><a href="https://www.paytmpayments.com/dynamic-currency-conversion" target="_blank" rel="noopener">Dynamic Currency Conversion</a></li></ul></div><div><h3>In-Store Payments</h3><ul><li><a href="https://business.paytm.com/retail" target="_blank" rel="noopener">All-In-One QR</a></li><li><a href="https://business.paytm.com/soundbox" target="_blank" rel="noopener">Soundbox™</a></li><li><a href="https://business.paytm.com/pos-card-machine" target="_blank" rel="noopener">All-In-One POS</a></li><li><a href="https://business.paytm.com/accept-international-payments" target="_blank" rel="noopener">International Payment Solution</a></li></ul><h3>Pricing</h3><ul><li><a href="https://business.paytm.com/pricing" target="_blank" rel="noopener">Online Payments</a></li><li><a href="https://business.paytm.com/pricing#corporates" target="_blank" rel="noopener">In-Store Payments</a></li></ul><h3>Gratification</h3><ul><li><a href="https://business.paytm.com/employee-benefits" target="_blank" rel="noopener">Employee Benefits</a></li><li><a href="https://business.paytm.com/enterprise-bill-payments" target="_blank" rel="noopener">Utility Bill Payments</a></li></ul></div><div><h3>Industry Solutions</h3><ul><li><a href="https://www.paytmpayments.com/paytm-partner-program" target="_blank" rel="noopener">Paytm Partner Program</a></li><li><a href="https://www.paytmpayments.com/paytm-startups" target="_blank" rel="noopener">Startups &amp; SMBs</a></li><li><a href="https://www.paytmpayments.com/freelancers" target="_blank" rel="noopener">Freelancers</a></li></ul><h3>BFSI</h3><ul><li><a href="https://business.paytm.com/bfsi-investments" target="_blank" rel="noopener">Investments</a></li><li><a href="https://www.paytmpayments.com/bfsi-insurance" target="_blank" rel="noopener">Insurance</a></li><li><a href="https://business.paytm.com/bfsi-loans" target="_blank" rel="noopener">Lending</a></li><li><a href="https://business.paytm.com/credit-card-bill-payments" target="_blank" rel="noopener">Credit Card Bill Payment</a></li></ul></div><div><h3>Business Tools</h3><ul><li><a href="https://business.paytm.com/p4b-app-download" target="_blank" rel="noopener">Business App</a></li><li><a href="https://business.paytm.com/paytm-pi" target="_blank" rel="noopener">Pi by Paytm</a></li><li><a href="https://business.paytm.com/payment-invoices" target="_blank" rel="noopener">Paytm Invoices</a></li><li><a href="https://business.paytm.com/pos-billing-software" target="_blank" rel="noopener">POS Billing Software</a></li><li><a href="https://business.paytm.com/paytmmloyal" target="_blank" rel="noopener">Paytm m’Loyal</a></li></ul><h3>Grow &amp; Earn</h3><ul><li><a href="https://business.paytm.com/miniapps" target="_blank" rel="noopener">Mini App Program</a></li><li><a href="https://ads.paytm.com/" target="_blank" rel="noopener">Advertising</a></li><li><a href="https://seller.paytm.com/login" target="_blank" rel="noopener">Paytm for Resellers</a></li><li><a href="https://paytm.com/psa" target="_blank" rel="noopener">Paytm Service Agent</a></li></ul></div><div><h3>Financial Services</h3><ul><li><a href="https://www.paytmbank.com/salary-account" target="_blank" rel="noopener">Salary Account</a></li><li><a href="https://www.paytmbank.com/business-banking/business-account" target="_blank" rel="noopener">Current Account</a></li><li><a href="https://paytminsurance.co.in/" target="_blank" rel="noopener">Insurance Broking</a></li><li><a href="https://www.paytmmoney.com/mutual-funds" target="_blank" rel="noopener">Mutual Funds</a></li><li><a href="https://www.paytmmoney.com/nps-national-pension-scheme" target="_blank" rel="noopener">Pension</a></li><li><a href="https://business.paytm.com/gold-offer" target="_blank" rel="noopener">Paytm Gold</a></li><li><a href="https://www.paytmbank.com/business-banking/nodal-account" target="_blank" rel="noopener">Nodal Account</a></li></ul><h3>Resources</h3><ul><li><a href="https://business.paytm.com/contact-us" target="_blank" rel="noopener">Contact Us</a></li><li><a href="https://business.paytm.com/blog" target="_blank" rel="noopener">Blog</a></li><li><a href="https://developer.paytm.com/docs" target="_blank" rel="noopener">Developer Documentation</a></li><li><a href="https://business.paytm.com/ewaste-compliance-tnc" target="_blank" rel="noopener">EPR Compliance</a></li><li><a href="https://www.paytmpayments.com/policies" target="_blank" rel="noopener">PPSL Policies</a></li></ul></div></div>
+    <details class="seo">
+      <summary>About Paytm for Business solutions <i class="chev"></i></summary>
+      <div class="txt"><p>Paytm for Business offers 360-degree solutions that help you at every step of your entrepreneurial journey. Our solutions will help you accept payments, disburse payments, manage your business(s), and grow efficiently.</p>
+<h4>Payment Solutions for Accepting In-Store Payments</h4>
+<p><strong>1. All-In-One QR Code:</strong><a href="https://business.paytm.com/retail" rel="noopener" target="_blank"> Accept a mobile payment through QR code</a> in your retail shop instantly with our All-In-One QR. When you’re trying to spend minimally or are searching for something more versatile, bulky card readers are a costly way to take payments. With QR payment solutions, getting set up is much easier. This greatly improves the overall customer experience: while you’re at complete ease with one QR code for all payment types, customers just need to scan a code, insert their card details and complete the payment.</p>
+<p><strong>2. All-In-One POS:</strong> <a href="https://business.paytm.com/pos-card-machine" rel="noopener" target="_blank">Accept payments from multiple sources using All-In-One POS.</a> Creating a proper customer experience leads to better customer satisfaction, and a fast point of sale allows you to complete transactions faster. Paytm offers a robust POS machine inclusive of POS card payment options added to the POS card swipe machine. This ensures that consumers don’t have long wait times and thus forms an excellent advantage for them too.</p>
+<p><strong>3. Soundbox<sup>™</sup>:</strong> Get notified of every payment received in-store via instant voice notification with Soundbox<sup>™</sup>. This solution enables you to never miss another payment and offers multilingual support while supporting multiple payment sources. <a href="https://business.paytm.com/soundbox" rel="noopener" target="_blank">You can check more details about Paytm Soundbox<sup>™</sup> here. </a></p>
+<h4>Collect Online Payments on Website, App or via Links</h4>
+<p><a href="https://www.paytmpayments.com/payment-gateway" rel="noopener" target="_blank">Paytm Payment Gateway enables you to accept online payments</a> via any device through a single robust processing platform. Our payment gateway lets you collect payments on any website, mobile app, tablet, or even using any social app. While there are many channels through which you can accept payments, all your transactions are reconciled in one platform — the Paytm Payment Gateway.</p>
+<p>In addition to our payment gateway, you can also <a href="https://www.paytmpayments.com/payment-link" rel="noopener" target="_blank"> accept payment via Payment Link</a> and share it with your customers via WhatsApp, Facebook, Email, or SMS to collect online payments. For us at Paytm, no distance is too big to receive payments. The Paytm Payment Link enables you to collect online payments remotely from your customers, without needing to have a website or an app.</p>
+<p><strong>What Makes Paytm, the Best Payment Gateway service provider in India?</strong></p>
+<p><strong>1. Go live instantly:</strong> You don't have to wait for hours to get started with Instant Activation. Our onboarding process is designed to fasten the account activation process, enabling you to accept online payments within minutes.</p>
+<p><strong>2. Get payments settled in your preferred bank account:</strong> With the Paytm Payment Gateway, you do not need to open a new bank account for collecting online payments. Simply provide the details of your preferred bank account at the time of onboarding, and we will ensure all your payments are settled in the same.</p>
+<p><strong>3. Widest Range of Payment Sources: </strong></p>
+<p><strong>• Paytm App:</strong> Paytm Payment Gateway gives your customers freedom to pay with their favorite e-wallet app - the Paytm App.</p>
+<p><strong>• Debit/Credit Cards:</strong> Paytm Payment Gateway supports payments via all debit and credit cards. For added convenience, we also let customers save their card details for a seamless experience every time they visit your website/App.</p>
+<p><strong>• All UPI Apps:</strong> Paytm Payment Gateway supports UPI (Unified Payment Interface) payments. The UPI payment source is one of the most preferred payment sources among customers. This payment source is given as a default checkout option so that your customers don't have to share sensitive bank information to complete a transaction.</p>
+<p><strong>• Netbanking:</strong> With the Paytm Payment Gateway, you can empower your customers to pay through net banking options from all leading banks.</p>
+<p><strong>• Paytm Postpaid:</strong> Paytm Payment Gateway gives you the edge over others by offering your customers the option to buy something now and pay for it later with Paytm Postpaid.</p>
+<p><strong>• <a href="https://business.paytm.com/emi" rel="noopener" target="_blank">EMI</a>:</strong> Paytm Payment Gateway also supports <a href="https://business.paytm.com/emi" rel="noopener" target="_blank">EMI</a> Payments to reduce upfront payments and make products affordable through flexible payment options for your customers.</p>
+<p><strong>4. Manage your business in one place with the powerful Business Dashboard: </strong></p>
+<p>Paytm Payment Gateway's robust Business Dashboard gives you full control over inbound &amp; outbound cash flows, bank accounts, and events all in one place.</p>
+<p><strong>• Transactions Management:</strong> Manage all your business transactions, initiate refunds, solve disputes, and get settlements from one dashboard. You can also download reports and get useful insights in real-time to make informed business decisions.</p>
+<p><strong>• Bank Account Management:</strong> Our Business Dashboard lets you manage your account with ease. You can edit your business details, bank details, notification settings, and much more in a single place.</p>
+<p><strong>• Notifications:</strong> With the Paytm Payment Gateway, you will get notified of every event, ensuring you stay informed and can take timely actions on the go.</p>
+<p><strong>5. World-Class Security:</strong> Paytm Payment Gateway's anti-fraud technology is PCI-DSS compliant with 128-bit encryption and ensures that all your transactions are secure.</p>
+<p><strong>6. Your own international (payment) gateway to go global:</strong> Paytm Payment Gateway lets you<a href="https://www.paytmpayments.com/accept-international-payments" rel="noopener" target="_blank"> accept international payments</a> from 200+ countries at the best possible rates via major International Cards.</p>
+<h4>Manage Your Business:</h4>
+<p>Create GST invoices with <a href="https://business.paytm.com/payment-invoices" rel="noopener" target="_blank"> Paytm Invoices</a> with all the details added such as discounts, shipping details, etc. You can even enable partial payments to enhance the customer experience further.</p>
+<p><a href="https://business.paytm.com/pos-billing-software" rel="noopener" target="_blank"> POS Billing Software</a> by Paytm simplifies the way you do billing at your point of sale, and record sale &amp; customer details. Not only does this solution make your billing system more efficient, but it also helps you print invoices the right way, share the invoices via WhatsApp, and get powerful business insights.</p>
+<h4>Grow Your Business:</h4>
+<p><a href="https://business.paytm.com/miniapps" rel="noopener" target="_blank"> Mini App Store</a> is a platform where businesses offering innovative products and services can list their Mini Apps and reach out to our monthly active Paytm App users.</p>
+<p>Advertise with India’s largest mobile business and leverage Paytm’s incredibly wide reach to grow your business with <a href="https://ads.paytm.com/" rel="noopener" target="_blank"> Paytm Ads</a>.</p></div>
+    </details>
+    <div class="legal">
+      <span>© 2025 Paytm Payments Services Ltd. (PPSL). All rights reserved · <a href="https://business.paytm.com/sitemap" target="_blank" rel="noopener">Sitemap</a></span>
+      <span>The online payment aggregator (PA) is provided by Paytm Payments Services Ltd. (PPSL)</span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<style>
+/* phones and tablets: kept last so it overrides every section's desktop rules */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media (max-width:959px){
+  .wgrid{grid-template-columns:1fr;grid-template-rows:auto 60px minmax(0,1fr);gap:12px;padding-top:62px;padding-bottom:calc(var(--ov) + 14px)}
+  .wgrid>*{height:auto}.wgrid>.wcards{height:100%}.wl{padding-top:0}
+  .wl h2.big{font-size:clamp(18px,min(3vh,5.4vw),30px);margin:12px 0 0;max-width:none}
+  .wl .cnt{display:none}
+  .wl .segs span{height:34px;padding:0 13px;font-size:13px}
+  .arc{height:60px}
+  .pl{left:50%;--cx:-50%;height:44px;padding:0 18px;font-size:13.5px}
+  .wcards{height:100%;max-width:460px;width:100%;margin:0 auto}
+  .wc{padding:16px 18px 18px;border-radius:24px}.wc h3{font-size:20px}.wc p{font-size:14px;margin-bottom:12px}.wc .pic{margin-bottom:12px}
+  .oh{max-width:min(660px,74vw)}
+  .oi b{white-space:normal;overflow:visible;letter-spacing:-.01em;font-size:clamp(9px,min(1.3vh,2.8vw),11.5px);line-height:1.15;height:2.5em;display:grid;place-items:center;padding-top:3px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .oh{max-width:58vw;font-size:clamp(18px,min(3.4vh,5.4vw),26px)}
+  .orow{grid-template-columns:repeat(4,1fr);gap:clamp(6px,1.2vh,10px) 8px;width:100%}.orow span{max-width:clamp(40px,7.4vh,62px);border-radius:18px}.orow b{font-size:clamp(9.5px,1.3vh,11px)}
+  .oi{aspect-ratio:1/1.32}
+  :root{--ov:28px}
+  .hero{padding-top:34px}.hero p{margin-bottom:20px}
+  .hbtn{flex-direction:column;align-items:stretch;gap:10px}.hbtn .cta{justify-content:center;height:50px;font-size:16px;padding:0 18px}
+  .hero picture img{margin-top:26px}
+  .brands h2{font-size:21px;margin-bottom:22px}
+  .seg{display:flex}.seg button{flex:1;padding:0 8px;font-size:13.5px}
+  h2.big{font-size:clamp(24px,7vw,30px);margin:18px 0 20px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:10px}
+  .card.big,.bento.flip .card.big{grid-column:1/-1;grid-row:auto;padding:20px;min-height:200px}
+  .card.big .ph{width:120px;height:160px}.card.big .tx{font-size:14.5px;max-width:none}.card.big .tx b{font-size:23px}.card.big .lg{height:34px}.card.big .lg img{max-height:34px}
+  .bento .bn{grid-column:1/-1;height:150px}
+  .bento .card:not(.big){padding:14px 12px 12px;border-radius:18px;min-height:176px;gap:4px 6px}
+  .bento .card:not(.big) .lg{height:22px}.bento .card:not(.big) .lg img{max-height:22px;max-width:96px}
+  .bento .card:not(.big) .tx{font-size:12.5px}.bento .card:not(.big) .tx b{font-size:14.5px}
+  .bento .card:not(.big) .ph{width:44px;height:62px}
+  .bento .card .qv{font-size:13px;min-height:28px}
+  .bento .card.lone{grid-column:1/-1;min-height:0}.bento .card.lone .ph{width:58px;height:78px}
+  .cards>.slot{grid-column:1/-1}
+  .ov .acts{flex-direction:column;align-items:stretch}.ov .acts .cta{justify-content:center}
+  .fd{padding:44px 0 76px}
+  .fintro .cta{width:100%;justify-content:center}
+  .qfoot .cta{padding:0 16px;font-size:14.5px}
+  .fr li button{min-height:32px}
+  .sec.pnl{padding-bottom:64px}
+  .fcard h2{font-size:22px}
+  .sec.dark .fcard{grid-template-columns:1fr;gap:18px}.sec.dark .fcard img{width:100%;height:170px}
+  .trust{padding:52px 0 56px}.trust h2{margin-bottom:24px}
+  .trust ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:4px 16px 14px;scrollbar-width:none}.trust ul::-webkit-scrollbar{display:none}
+  .trust li{flex:0 0 76%;scroll-snap-align:center}
+  .app{padding-top:40px}
+  .fgrid{gap:8px 20px}.fgrid li{padding:6px 0}
+  .legal{flex-direction:column}
+}
+@media (max-width:640px) and (max-height:660px){.ofin p{display:none}}
+@media (max-width:360px){.bento .card:not(.big) .ph{display:none}.nb{padding:0 8px;font-size:13.5px}.hdr .logo img{height:36px}}
+@media (max-height:480px) and (orientation:landscape){.hero{padding-top:24px}}
+.fd.pnl{background:var(--tint)}
+</style>
+<script type="application/ld+json" id="ld"></script>
+<script>
+const B='https://business.paytm.com', P='https://www.paytmpayments.com';
+const CATS=[
+ {id:'offline',label:'Offline Payments',title:'Offline Payments',sub:'Upgrade your business with future-ready, AI-powered in-store payment devices',banner:'store-banner-pwe-2068',bannerAlt:'Accept payments in your stores',items:[
+  {id:'soundbox',name:'Soundbox',logo:'soundbox-logo-pwe-2068',img:'soundbox-pwe-2068',line:'The Sound of India’s Growing Business',url:B+'/soundbox',cta:'View features & specs',
+   pts:['Instant voice payment confirmation with 4G connectivity','Available in 11 regional languages','Accept payments through multiple payment methods','Now, listen & see every payment']},
+  {id:'payments-qr',name:'Payments QR',logo:'payments-qr-logo-pwe-2068',img:'payments-qr-pwe-2068',line:'Simplify digital payments by enabling all UPI Apps',url:B+'/retail',cta:'View features & specs',
+   pts:['The only QR to accept all payment modes','Unlimited payment acceptance for your business','Single-point reconciliation for all your payments','Get your All-in-One QR free with the Paytm for Business App']},
+  {id:'card-machine',name:'Card Machine',logo:'pos-logo',img:'pos-img-pwe-2068',line:'India’s most reliable & versatile Card Machine',url:B+'/pos-card-machine',cta:'View features & specs',
+   pts:['Debit/Credit Cards, all UPI Apps, Brand/Bank EMIs and Gift Cards','Multi-bank acquiring & smart AI routing for uninterrupted business','Single-point reconciliation with batch, on-demand and instant settlements','Accept 95+ currencies']},
+  {id:'dynamic-qr',name:'Dynamic QR',logo:'dynamic-qr-logo-pwe-2068',img:'dynamic-qr-pwe-2068',line:'Accept contactless & error free payments with Paytm Dynamic QR',url:B+'/dynamic-qr',cta:'View features & specs',
+   pts:['Compatible with all POS terminals, with instant activation','Pre-filled amount and instant visual confirmation','Instant QR generation for every transaction, so queues stay short','High payment success rate with smart payment routing']}]},
+ {id:'online',label:'Online Payments',title:'Online Payments',sub:'Accept online payments on your business website, app or through Links',banner:'accept-banner-pwe-2068',bannerAlt:'Accept payments online',items:[
+  {id:'payment-gateway',name:'Payment Gateway',logo:'pg-logo-pwe-2068',img:'pg-pwe-2068',line:'Lightning fast payments that never fail',url:P+'/payment-gateway',cta:'View features & specs',
+   pts:['100% digital onboarding with minimal documentation','100+ payment methods: UPI, Cards, Net Banking, EMI and more','APIs, SDKs and ready plugins for Shopify, WooCommerce, Magento','T+1, same-day and on-demand settlement options']},
+  {id:'payment-links',name:'Payment Links',logo:'plink-logo',img:'plink-pwe-2068',line:'Seamless payment collection across India, zero coding',url:B+'/payment-link',cta:'View features & specs',
+   pts:['No website or app needed','Share through SMS, Email or WhatsApp','100+ payment instruments supported','Easy reconciliation using Dashboard']},
+  {id:'upi-payments',name:'UPI Payments',logo:'upi-logo',img:'upi-pwe-2068',line:'Accept payments directly to your bank account',url:P+'/upi',cta:'View features & specs',
+   pts:['Customers pay to your bank account using Paytm or any UPI app','Best-in-class UPI success rate with hosted or API-based solutions','Customers enter a VPA or choose their favourite UPI app','One SDK to integrate all payment instruments including UPI']},
+  {id:'subscription',name:'Subscription',logo:'sub-logo',img:'sub-pwe-2068',line:'Automate recurring payments with multiple payments options',url:P+'/subscriptions',cta:'View features & specs',
+   pts:['Recurring payments from 100+ payment sources','Smart Retry: failed payments are retried until successful','Subscription Links: no coding, website or app required','Recurring payments through UPI Autopay']}]},
+ {id:'developer',label:'Developer APIs',feature:true,title:'Developer-friendly APIs for seamless integration',img:'api-pwe-2068',imgAlt:'Developer-friendly APIs',code:true,
+  pts:['Rest based APIs with response returned in JSON','Sample CURL request/response','Code snippets for multiple backend languages','Possible and example values of different parameters given'],
+  cta:'View Documentation',url:'https://developer.paytm.com/docs'},
+ {id:'manage',label:'Manage Your Business',title:'Manage Your Business',sub:'Get the boost your business needs with Business Loans & Insurance',banner:'manage-banner-pwe-2068',bannerAlt:'Manage your business',items:[
+  {id:'business-loans',name:'Paytm Business Loans',logo:'pbl-logo',img:'loans-pwe-2068',line:'Get up to ₹10 lakh Business loan in just 5 minutes',url:B+'/bfsi-loans',cta:'Apply Now',pts:[]},
+  {id:'insurance',name:'Paytm Insurance',logo:'insu-logo-pwe-2068',img:'insu-img-pwe-2068',line:'Get shop insurance @ just ₹1/day. Check Health & Life insurance',url:P+'/bfsi-insurance',cta:'Buy in just 3 clicks',pts:[]}]},
+ {id:'grow',label:'Grow Your Business',title:'Grow Your Business',sub:'Run your Ad on Paytm App & reach 300 crore+ Paytm users. Boost sales with no cost EMI & Mini Apps',banner:'grow2-pwe-2068',bannerAlt:'Grow your business',items:[
+  {id:'mini-app-store',name:'Paytm Mini App Store',logo:'Group120880',img:'Group120673',line:'Make your business discoverable to Paytm',url:B+'/miniapps',cta:'Learn More',
+   pts:['Integrate using open source technologies like HTML and JavaScript','Use your existing mobile website or web app with minimal effort','Run cashback offers for your users through the Paytm Promo engine','Users reach your platform by searching for your brand name on Paytm']},
+  {id:'no-cost-emi',name:'No Cost EMI',logo:'nocost-pwe1291',img:'emi-pwe-2068',line:'Offer affordable EMIs on Popular Brands',url:B+'/emi-offers',cta:'Learn More',pts:[]},
+  {id:'paytm-ads',name:'Paytm Ads',logo:'Group120881',img:'paytm-ads-pwe-2068',line:'Run Ad campaigns on Paytm App & generate new leads',url:'https://ads.paytm.com/',cta:'Advertise on Paytm App',pts:[]}]},
+ {id:'dashboard',label:'Business Dashboard',feature:true,title:'More Power to you.',title2:'More power to your business.',img:'power-pwe-2068',imgAlt:'Intelligent Business Dashboard',
+  pts:['Track payments in a single window.','View daily bank settlements.','Initiate refunds to your customers instantly.','View user profiles & monthly growth suggestions.'],
+  cta:'Book a Demo',url:B+'/contact-us'}
+];
+const $=s=>document.querySelector(s), esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const NAV={offline:'Offline Payments',online:'Online Payments',developer:'Developer APIs',manage:'Manage Business',grow:'Grow Business',dashboard:'Dashboard'};
+const ORDER=['offline','online','manage','grow','developer','dashboard'].map(id=>CATS.find(c=>c.id===id));
+const view=$('#view'), nav=$('#nav');
+let open=null, spy=null;
+const find=id=>{for(const c of CATS){if(c.id===id)return{cat:c,item:null};const it=(c.items||[]).find(i=>i.id===id);if(it)return{cat:c,item:it}}return {cat:null,item:null}};
+const catOf=it=>CATS.find(c=>(c.items||[]).includes(it));
+
+nav.innerHTML=ORDER.map(c=>`<div class="ni"><button class="nb" type="button" data-go="${c.id}">${esc(NAV[c.id])}${c.items?'<i class="car"></i>':''}</button>${c.items?`<div class="dd">${c.items.map(i=>`<button type="button" data-go="${i.id}"><img src="img/${i.img}.webp" alt=""><b>${esc(i.name)}</b><span>${esc(i.line)}</span></button>`).join('')}<button class="all" type="button" data-go="${c.id}">View all ${esc(c.label)} <i class="chev"></i></button></div>`:''}</div>`).join('');
+
+const GROUPS=[['pay',['offline','online']],['more',['manage','grow']]].map(([id,cs])=>({id,cats:cs.map(k=>CATS.find(c=>c.id===k))}));
+const pinOK=matchMedia('(min-height:480px)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+let widx=0;
+const HL={offline:['Upgrade your business with future-ready,',' AI-powered in-store payment devices'],online:['Accept online payments',' on your business website, app or through Links'],manage:['Get the boost your business needs',' with Business Loans & Insurance'],grow:['Run your Ad on Paytm App & reach 300 crore+ Paytm users.',' Boost sales with no cost EMI & Mini Apps']};
+const groupOf=c=>GROUPS.find(g=>g.cats.includes(c));
+const active={pay:GROUPS[0].cats[0],more:GROUPS[1].cats[0]};
+const cardHTML=(i,big,lone)=>`<button class="card${big?' big':''}${lone?' lone':''}" type="button" data-item="${i.id}" aria-expanded="false" aria-controls="slot-${catOf(i).id}">
+  <span class="lg"><img src="img/${i.logo}.svg" alt=""></span>
+  <span class="tx"><b>${esc(i.name)}</b>${esc(i.line)}</span><img class="ph" src="img/${i.img}.webp" alt="">
+  <span class="qv">Quick view <i class="chev"></i></span></button>`;
+const bn=(c,cls)=>`<img class="bn ${cls}" src="img/${c.banner}.webp" alt="${esc(c.bannerAlt)}">`;
+function bodyHTML(c){
+  const n=c.items.length, cards=c.items.map((i,k)=>cardHTML(i,n===4&&k===0,n===4&&k===3)).join('');
+  const [a,z]=HL[c.id];
+  return `<h2 class="big">${esc(a)}<i>${esc(z)}</i></h2><div class="cards bento b${n}${c.id==='online'?' flip':''}">${cards}</div><div class="slot" id="slot-${c.id}" aria-live="polite"></div>`;
+}
+const groupHTML=g=>`<section class="sec pnl${g.id==='more'?' alt':''}" id="g-${g.id}" data-spy="${g.id}"><div class="wrap">
+  <div class="seg" role="tablist">${g.cats.map(c=>`<button role="tab" type="button" data-cat="${c.id}" aria-selected="${active[g.id]===c}">${esc(c.label)}</button>`).join('')}</div>
+  <div class="gbody" id="gb-${g.id}">${bodyHTML(active[g.id])}</div></div></section>`;
+const fHTML=c=>`<div class="fcard ${c.code?'dark':'lite'}" id="s-${c.id}"><div><h2>${esc(c.title)}${c.title2?`<span class="t2">${esc(c.title2)}</span>`:''}</h2><ul class="fl">${c.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+  <a class="cta" href="${c.url}" target="_blank" rel="noopener">${esc(c.cta)} <i class="chev"></i></a></div><img src="img/${c.img}.webp" alt="${esc(c.imgAlt)}"></div>`;
+function setCat(c){
+  const g=groupOf(c); if(!g||active[g.id]===c) return;
+  if(open&&catOf(open)===active[g.id]) open=null;
+  active[g.id]=c; const gb=$('#gb-'+g.id);
+  gb.innerHTML=bodyHTML(c); prepMotion(gb); frame(true);
+  $('#g-'+g.id).querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-selected',b.dataset.cat===c.id));
+  crumb(true);
+}
+const W=GROUPS[1].cats.flatMap(c=>c.items);
+const orbitHTML=()=>`<section class="pin orbit pnl" id="orbit" style="--len:1.6"><div class="stick">
+  <h2 class="oh" id="oh">360-degree payments tech solutions <i>that help you at every step of your business.</i></h2>
+  ${GROUPS[0].cats.flatMap(c=>c.items).map(i=>`<span class="oi"><span class="op"><img src="img/${i.img}.webp" alt=""></span><b>${esc(i.name)}</b></span>`).join('')}
+  <span class="core"><img src="img/business-logo.svg" alt=""></span>
+  <div class="oend"><i class="ospace"></i><div class="ofin"><p>Open a merchant account, accept digital payments and log in to manage settlements, QR codes and your Soundbox.</p>
+    <a class="cta" href="${B}/p4b-app-download" target="_blank" rel="noopener">Become a Paytm Merchant <i class="chev"></i></a></div>
+  <div class="orow">${GROUPS[0].cats.flatMap(c=>c.items).map((i,k)=>`<button type="button" data-go="${i.id}" style="--i:${k}"><span><img src="img/${i.img}.webp" alt=""></span><b>${esc(i.name)}</b></button>`).join('')}</div></div></div></section>`;
+const wheelHTML=()=>`<section class="pin wheel pnl alt" id="g-more" data-spy="more" style="--len:2.3"><div class="stick"><div class="wrap wgrid">
+  <div class="wl"><div class="segs">${GROUPS[1].cats.map(c=>`<span data-k="${c.id}">${esc(c.label)}</span>`).join('')}</div><h2 class="big" id="wh"></h2><div class="cnt"><b id="wn">01</b><u></u> 0${W.length}</div></div>
+  <div class="arc">${W.map((i,k)=>`<button class="pl" type="button" data-step="${k}"><span>${esc(i.name)}</span></button>`).join('')}</div>
+  <div class="wcards">${W.map(i=>`<article class="wc"><div class="pic"><img src="img/${i.img}.webp" alt="${esc(i.name)}"></div><h3>${esc(i.name)}</h3><p>${esc(i.line)}</p><a class="cta" href="${i.url}" target="_blank" rel="noopener">${esc(i.cta)} <i class="chev"></i></a></article>`).join('')}</div>
+</div></div></section>`;
+function stepTo(k,beh='smooth'){const sc=$('#g-more'), h=$('.hdr').offsetHeight, top=sc.getBoundingClientRect().top+scrollY, travel=sc.offsetHeight-sc.querySelector('.stick').offsetHeight; scrollTo({top:top-h+((k+.5)/W.length)*travel,behavior:beh})}
+const target=c=>c.feature?$('#s-'+c.id):$('#g-'+groupOf(c).id);
+function ovHTML(it){
+  return `<div class="ov" id="ov">
+    <div class="pic"><img src="img/${it.img}.webp" alt="${esc(it.name)}"></div>
+    <div>
+      <div class="top"><div><h3>${esc(it.name)}</h3><p class="tag">${esc(it.line)}</p></div><button class="x" type="button" data-close aria-label="Close ${esc(it.name)} overview"></button></div>
+      ${it.pts.length?`<ul class="pts">${it.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
+      <div class="acts"><a class="cta" href="${it.url}" target="_blank" rel="noopener">${esc(it.cta)} <i class="chev"></i></a><a class="lnk" href="${B}/p4b-app-download" target="_blank" rel="noopener">Become a Paytm Merchant <i class="chev"></i></a></div>
+    </div></div>`;
+}
+view.innerHTML=`<div class="cbar"><div class="in"><div class="wrap"><nav aria-label="Breadcrumb"><ol class="crumbs" id="crumbs"></ol></nav></div></div></div>`+(pinOK?orbitHTML():'')
+  +groupHTML(GROUPS[0])+finderHTML()+(pinOK?wheelHTML():groupHTML(GROUPS[1]))
+  +`<section class="sec pnl dark" data-spy="developer"><i class="orb"></i><div class="wrap"><div class="fgridx">${ORDER.filter(c=>c.feature).map(fHTML).join('')}</div></div></section>`;
+
+// ---- Finder: four quick questions -> matching products ----
+const FQ=[['where','Where do you take payments?',[['store','At my shop or counter'],['online','On my website or app'],['both','Both'],['none','I don’t have a website or app']]],
+  ['type','What kind of payments are they?',[['once','One-time purchases'],['rec','Recurring (subscriptions, fees, rent)'],['high','High-value items']]],
+  ['vol','Monthly sales volume of your business',[['a','₹0 – 5 lakh'],['b','₹5 – 10 lakh'],['c','₹10 lakh – 2.5 crore'],['d','Above ₹2.5 crore']]],
+  ['extra','Anything else you need?',[['loan','A business loan'],['ins','Shop insurance'],['reach','More customers']],'Optional. Pick any that apply.']];
+function finderHTML(){return `<section class="fd pnl" id="finder"><div class="wrap"><div id="fbody" aria-live="polite"></div></div></section>`}
+let fstep=-1, fdir=1;
+const F={where:null,type:null,vol:null,extra:new Set()};
+function recs(){
+  const r=[], add=(id,why)=>{ if(!r.some(x=>x[0]===id)) r.push([id,why]) }, w=F.where, shop=w==='store'||w==='both', web=w==='online'||w==='both';
+  if(!w) return r;
+  if(shop){
+    if(F.vol==='c'||F.vol==='d'){add('card-machine','Cards, UPI and EMI at a busy counter'); add('dynamic-qr','Works with your POS billing system')}
+    else if(F.vol==='b'){add('soundbox','Voice confirmation for every counter payment'); add('card-machine','Accept cards as well as UPI')}
+    else{add('payments-qr','One QR for all UPI apps at your counter'); add('soundbox','Voice confirmation for every counter payment')}
+    if(F.type==='high') add('card-machine','Card and EMI payments for high-value items');
+  }
+  if(web){add('payment-gateway','Accept payments on your website or app'); if(w==='online') add('upi-payments','UPI directly on your checkout')}
+  if(w==='none') add('payment-links','Collect payments without a website or app');
+  if(F.type==='rec'&&!shop||F.type==='rec'&&web) add('subscription','Automates your recurring payments');
+  if(F.type==='high') add('no-cost-emi','Makes high-value purchases affordable');
+  if(F.extra.has('loan')) add('business-loans','You asked for a business loan');
+  if(F.extra.has('ins')) add('insurance','You asked for shop insurance');
+  if(F.extra.has('reach')){add('paytm-ads','Reach new customers on the Paytm app'); if(web) add('mini-app-store','List your website or app for Paytm users')}
+  return r;
+}
+function renderFinder(){
+  const el=$('#fbody'); let h;
+  if(fstep<0) h=`<div class="fintro"><div class="fan">${['payments-qr','payment-gateway','soundbox','payment-links','card-machine'].map(id=>{const it=find(id).item; return `<span class="oi"><span class="op"><img src="img/${it.img}.webp" alt=""></span><b>${esc(it.name)}</b></span>`}).join('')}</div>
+      <h2>Want to find <i>what suits your business?</i></h2><p class="lead">Answer ${FQ.length} quick questions and see the Paytm products that fit.</p>
+      <button class="cta" type="button" data-fstart>Find what suits my business <i class="chev"></i></button></div>`;
+  else if(fstep<FQ.length){
+    const q=FQ[fstep], multi=q[0]==='extra';
+    h=`<div class="qcard ${fdir>0?'fwd':'bwd'}"><div class="qtop"><span>Question ${fstep+1} of ${FQ.length}</span><i style="--q:${(fstep+1)/FQ.length}"></i></div>
+      <h3>${q[1]}</h3>${q[3]?`<p class="qsub">${q[3]}</p>`:''}
+      <div class="qopts n${q[2].length}">${q[2].map((o,n)=>`<button class="qopt" type="button" data-q="${q[0]}" data-v="${o[0]}" aria-pressed="${multi?F.extra.has(o[0]):F[q[0]]===o[0]}" style="--d:${n*60}ms"><em>${String.fromCharCode(65+n)}</em>${o[1]}</button>`).join('')}</div>
+      <div class="qfoot"><button type="button" data-fback>${fstep?'Back':'Cancel'}</button>${multi?`<button class="cta" type="button" data-fnext>Show my results <i class="chev"></i></button>`:''}</div></div>`;
+  }else{
+    const r=recs();
+    h=`<div class="qcard fwd res"><div class="qtop"><span>Your results</span><i style="--q:1"></i></div><h3>Recommended for your business</h3><p class="qsub">${r.length} product${r.length>1?'s':''} based on your answers</p>
+      <ul class="fr">${r.map(([id,why],n)=>{const it=find(id).item; return `<li style="animation-delay:${n*70}ms"><img src="img/${it.img}.webp" alt=""><div><b>${esc(it.name)}</b><span>${esc(why)}</span></div><button type="button" data-go="${id}">Quick view <i class="chev"></i></button></li>`}).join('')}</ul>
+      <div class="qfoot"><button type="button" data-freset>Start again</button><a class="cta" href="${B}/p4b-app-download" target="_blank" rel="noopener">Become a Paytm Merchant <i class="chev"></i></a></div></div>`;
+  }
+  el.innerHTML=h; prepMotion(el); frame();
+}
+function setOpen(it){
+  if(open){const s=$('#slot-'+catOf(open).id); if(s){const g=s.closest('.gbody').querySelector('.cards'); s.innerHTML=''; g.after(s)}}
+  open=it||null;
+  view.querySelectorAll('.card').forEach(b=>b.setAttribute('aria-expanded',!!it&&b.dataset.item===it.id));
+  if(it){
+    const s=$('#slot-'+catOf(it).id), card=view.querySelector(`[data-item="${it.id}"]`);
+    s.innerHTML=ovHTML(it);
+    if(matchMedia('(max-width:640px)').matches) card.after(s);   // on phones the overview opens right under the tapped card
+  }
+  crumb(true);
+}
+function crumb(force){
+  const line=$('.hdr').offsetHeight+110; let id=null;
+  view.querySelectorAll('[data-spy]').forEach(s=>{ if(s.getBoundingClientRect().top<=line) id=s.dataset.spy });
+  const c=id&&(active[id]||CATS.find(k=>k.id===id));
+  const wit=pinOK&&id==='more'?W[widx]:null;
+  const key=(c?c.id:'')+'|'+(wit?wit.id:open&&c&&catOf(open)===c?open.id:'');
+  if(key===spy&&!force) return; spy=key;
+  const feat=c&&c.feature, label=feat?'Developer APIs & Business Dashboard':c&&c.label, it=wit||(open&&c&&catOf(open)===c?open:null);
+  $('.cbar').classList.toggle('on',!!c);
+  $('#crumbs').innerHTML=`<li>${c?'<button type="button" data-home>Home</button>':'<span aria-current="page">Home</span>'}</li>`
+    +(c?(it?`<li><button type="button" data-go="${c.id}">${esc(label)}</button></li><li><span aria-current="page">${esc(it.name)}</span></li>`:`<li><span aria-current="page">${esc(label)}</span></li>`):'');
+  nav.querySelectorAll('.nb').forEach(b=>{const on=c&&(b.dataset.go===c.id||(feat&&b.dataset.go==='dashboard')); if(on) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current')});
+  const el=[{name:'Home',item:B+'/'}]; if(c){el.push({name:label,item:B+'/#'+c.id}); if(it) el.push({name:it.name,item:it.url})}
+  $('#ld').textContent=JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:el.map((e,i)=>({'@type':'ListItem',position:i+1,name:e.name,item:e.item}))});
+}
+function show(id,opt={}){
+  const beh=opt.instant?'instant':'smooth';
+  if(id==='home'||!id){ if(open) setOpen(null); if(opt.scroll) scrollTo({top:0,behavior:beh}); return }
+  const {cat:c,item:it}=find(id); if(!c) return;
+  if(pinOK&&groupOf(c)&&groupOf(c).id==='more'){ if(opt.scroll||it) stepTo(W.indexOf(it||c.items[0]),beh); return }
+  setCat(c);
+  if(it&&open!==it) setOpen(it); else if(!it&&open&&catOf(open)===c&&opt.close) setOpen(null);
+  if(opt.scroll) target(c).scrollIntoView({behavior:beh,block:'start'});
+  else if(it&&opt.reveal){const r=$('#ov').getBoundingClientRect(); if(r.bottom>innerHeight||r.top<$('.hdr').offsetHeight+50) $('#ov').scrollIntoView({behavior:'smooth',block:'nearest'})}
+}
+function go(id,opt){ if(location.hash.slice(1)!==id){try{history.pushState(null,'','#'+id)}catch(e){location.hash=id}} show(id,opt) }
+
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-q],[data-freset],[data-finder],[data-fstart],[data-fback],[data-fnext]');
+  if(f){
+    fdir=1;
+    if(f.hasAttribute('data-finder')){ if(fstep<0) fstep=0; renderFinder(); $('#finder').scrollIntoView({behavior:'smooth',block:'start'}); return }
+    if(f.hasAttribute('data-fstart')) fstep=0;
+    else if(f.hasAttribute('data-freset')){F.where=F.type=F.vol=null; F.extra.clear(); fstep=0}
+    else if(f.hasAttribute('data-fback')){fstep--; fdir=-1}
+    else if(f.hasAttribute('data-fnext')) fstep++;
+    else{const q=f.dataset.q,v=f.dataset.v;
+      if(q==='extra'){F.extra.has(v)?F.extra.delete(v):F.extra.add(v); f.setAttribute('aria-pressed',F.extra.has(v)); return}
+      F[q]=v; f.setAttribute('aria-pressed','true'); fstep++; setTimeout(renderFinder,260); return }
+    renderFinder(); return;
+  }
+  const st=e.target.closest('[data-step]'); if(st){stepTo(+st.dataset.step); return}
+  const t=e.target.closest('[data-go],[data-item],[data-close],[data-home],[data-cat]'); if(!t) return;
+  if(t.dataset.cat){go(t.dataset.cat,{}); return}
+  if(t.closest('.nav')){nav.classList.add('shut'); t.blur()}
+  if(t.hasAttribute('data-home')){e.preventDefault(); go('home',{scroll:true}); return}
+  if(t.dataset.go){go(t.dataset.go,{scroll:true,close:!!t.closest('.crumbs')}); return}
+  if(t.hasAttribute('data-close')){const b=view.querySelector(`[data-item="${open.id}"]`), c=catOf(open); go(c.id,{close:true}); if(b) b.focus({preventScroll:true}); return}
+  if(t.dataset.item){ if(open&&open.id===t.dataset.item) go(catOf(open).id,{close:true}); else go(t.dataset.item,{reveal:true}) }
+});
+nav.addEventListener('mouseleave',()=>nav.classList.remove('shut'));
+nav.addEventListener('mouseover',e=>{const ni=e.target.closest('.ni'); if(ni&&ni!==nav._h){nav._h=ni; nav.classList.remove('shut')}});
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&open) go(catOf(open).id,{close:true}) });
+// ---- Scroll-driven motion ----
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches, cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+function prepMotion(root){
+  if(still) return;
+  root.querySelectorAll('h2.big:not(#wh),.fd h2,.trust h2,.fcard h2,.oh').forEach(h=>{            // headings light up word by word
+    if(h.dataset.words) return; h.dataset.words=1;
+    const walk=n=>[...n.childNodes].forEach(k=>{ if(k.nodeType===3){const f=document.createDocumentFragment(); k.textContent.split(/(\s+)/).forEach(t=>{ if(!t) return; if(/^\s+$/.test(t)) f.append(t); else{const w=document.createElement('span'); w.className='w'; w.textContent=t; f.append(w)} }); k.replaceWith(f)} else if(k.nodeType===1) walk(k) });
+    walk(h); h.classList.add('ready');
+  });
+  root.querySelectorAll('.bento').forEach(g=>{                                      // cards remember which way they fly in from
+    const cx=g.offsetWidth/2, cy=g.offsetHeight/2;
+    [...g.children].forEach((el,k)=>{el._d=[(el.offsetLeft+el.offsetWidth/2-cx)/cx,(el.offsetTop+el.offsetHeight/2-cy)/cy,k]});
+  });
+}
+function frame(){
+  const vh=innerHeight, y=scrollY, root=document.documentElement;
+  crumb(); $('.hdr').classList.toggle('scrolled',y>8);
+  root.style.setProperty('--sp',cl(y/Math.max(1,root.scrollHeight-vh)).toFixed(4));
+  if(still) return;
+  const hi=$('.hero picture img'); if(hi) hi.style.setProperty('--hp',cl(y/380).toFixed(3));
+  document.querySelectorAll('[data-words]:not(.oh)').forEach(h=>{
+    const r=h.getBoundingClientRect(); if(r.top>vh*1.2||r.bottom<-200) return;
+    const ws=h.querySelectorAll('.w'), p=cl((vh*.9-r.top)/(vh*.38))*ws.length;
+    ws.forEach((w,i)=>w.classList.toggle('on',i<p));
+  });
+  document.querySelectorAll('.bento').forEach(g=>{
+    const r=g.getBoundingClientRect(); if(r.top>vh*1.4||r.bottom<-300) return;
+    const p=cl((vh*.98-r.top)/(vh*.52)), drift=cl((vh-r.top)/(vh+r.height))-.5, small=innerWidth<=640;
+    [...g.children].forEach(el=>{ if(!el._d) return; const [dx,dy,k]=el._d, e=1-Math.pow(1-cl(p*1.45-k*.09),3), st=el.style;
+      st.setProperty('--tx',(small?0:(1-e)*dx*110).toFixed(1)+'px');
+      st.setProperty('--ty',((1-e)*(dy*60+90)).toFixed(1)+'px');
+      st.setProperty('--sc',(.84+.16*e).toFixed(3)); st.setProperty('--rot',((1-e)*(k%2?5:-5)).toFixed(2)+'deg'); st.setProperty('--op',cl(e*1.5).toFixed(3));
+    });
+  });
+  const hh=$('.hdr').offsetHeight, sp=sc=>{const r=sc.getBoundingClientRect(); return cl((hh-r.top)/(sc.offsetHeight-sc.querySelector('.stick').offsetHeight))}, ez=t=>t*t*(3-2*t);
+  const ob=$('#orbit'); if(ob){                                   // products circle the heading, then fold into one mark
+    const r=ob.getBoundingClientRect(); if(r.top<vh&&r.bottom>0){
+      const p=sp(ob), pre=cl((vh-r.top)/vh), t=ez(cl((p-.46)/.28)), stg=ob.querySelector('.stick'), its=ob.querySelectorAll('.oi'), cw=its[0].offsetWidth, ch=its[0].offsetHeight, nar=stg.offsetWidth<700, rx=Math.min(stg.offsetWidth/2-cw/2-(nar?10:28),620), ry=Math.min(stg.offsetHeight/2-ch/2-(nar?14:22),nar?330:300);
+      const key=rx+'|'+ry; if(ob._k!==key){ob._k=key; const N=720,T=[0]; let px=rx,py=0; for(let j=1;j<=N;j++){const a=j/N*6.2832,x=Math.cos(a)*rx,y=Math.sin(a)*ry; T.push(T[j-1]+Math.hypot(x-px,y-py)); px=x; py=y} ob._T=T}
+      const T=ob._T, L=T[T.length-1], ang=f=>{f=((f%1)+1)%1; const d=f*L; let lo=0,hi=T.length-1; while(hi-lo>1){const m=(lo+hi)>>1; if(T[m]<d) lo=m; else hi=m} return (lo+(d-T[lo])/Math.max(1e-6,T[hi]-T[lo]))/(T.length-1)*6.2832};
+      its.forEach((el,i)=>{const a=ang(i/its.length+(p*4.4+pre*.9)/6.2832), sn=Math.sin(a), d=(sn+1)/2, rad=(1-t)*(.55+.45*ez(cl(pre*1.3))), s=el.style;
+        s.setProperty('--x',(Math.cos(a)*rx*rad).toFixed(1)+'px'); s.setProperty('--y',(sn*ry*rad).toFixed(1)+'px'); s.setProperty('--s',((.95+.1*d)*(1-.8*t)).toFixed(3));
+        s.setProperty('--r',(t*140).toFixed(1)+'deg'); s.setProperty('--o',cl(pre*2.2)*(t>.97?0:1)); s.setProperty('--z',nar?1:(sn>0?3:1))});
+      const oh=$('#oh'), ws=oh.querySelectorAll('.w'), n=cl(p/.34)*ws.length; ws.forEach((w,i)=>w.classList.toggle('on',i<n));
+      oh.style.setProperty('--ho',(1-cl((p-.46)/.14)).toFixed(3)); oh.style.setProperty('--hs',(1-.12*t).toFixed(3));
+      const cs=ez(cl((p-.62)/.16)), fo=ez(cl((p-.74)/.12)); stg.style.setProperty('--cs',cs.toFixed(3)); stg.style.setProperty('--fo',fo.toFixed(3));
+      const osp=ob.querySelector('.ospace'); stg.style.setProperty('--lift',(osp.offsetTop+osp.offsetHeight/2-stg.offsetHeight/2).toFixed(1)+'px');
+
+    }}
+  const wl=$('#g-more.wheel'); if(wl){                             // pills turn on an arc while the product card changes
+    const r=wl.getBoundingClientRect(); if(r.top<vh&&r.bottom>0){
+      const p=sp(wl), raw=cl(p*W.length-.5,0,W.length-1), b0=Math.floor(raw), pos=Math.min(W.length-1,b0+ez(cl((raw-b0-.34)/.32))), k=Math.round(pos), R=Math.min(vh*.62,460);
+      wl.querySelectorAll('.pl').forEach((el,i)=>{const d=i-pos, a=d*.36, s=el.style; if(innerWidth<960){s.setProperty('--x',(d*Math.min(innerWidth*.5,220)).toFixed(1)+'px'); s.setProperty('--y',(d*d*7).toFixed(1)+'px')} else{s.setProperty('--y',(Math.sin(a)*R).toFixed(1)+'px'); s.setProperty('--x',((Math.cos(a)-1)*R*.3+34).toFixed(1)+'px')} s.setProperty('--s',(1-Math.min(.22,Math.abs(d)*.09)).toFixed(3)); s.setProperty('--o',cl(1.3-Math.abs(d)*.7).toFixed(3)); el.classList.toggle('on',i===k)});
+      wl.querySelectorAll('.wc').forEach((el,i)=>{const d=i-pos, s=el.style; s.setProperty('--y',(d*70).toFixed(1)+'px'); s.setProperty('--s',(1-Math.min(.12,Math.abs(d)*.12)).toFixed(3)); s.setProperty('--r',(d*5).toFixed(2)+'deg'); s.setProperty('--o',cl(1-Math.abs(d)*1.7).toFixed(3)); s.zIndex=i===k?2:1; s.pointerEvents=i===k?'auto':'none'});
+      wl.style.setProperty('--wp2',p.toFixed(3));
+      const c=catOf(W[k]); if(k!==widx||!$('#wh').dataset.c||active.more!==c){ widx=k; $('#wn').textContent='0'+(k+1);
+        if($('#wh').dataset.c!==c.id){const [a,z]=HL[c.id], h=$('#wh'); h.dataset.c=c.id; h.innerHTML=esc(a)+'<i>'+esc(z)+'</i>'; h.classList.remove('swap'); void h.offsetWidth; h.classList.add('swap'); wl.querySelectorAll('.segs span').forEach(x=>x.classList.toggle('on',x.dataset.k===c.id))}
+        active.more=c; crumb(true) }
+    }}
+  const pn=[...document.querySelectorAll('.pnl')];
+  pn.forEach((s,i)=>{ const nx=pn[i+1], w=s.querySelector(':scope>.wrap'); if(!w) return;                 // a panel eases back as the next one covers it
+    const q=nx?cl((vh*.55-nx.getBoundingClientRect().top)/(vh*.55)):0; w.style.setProperty('--ps',(1-.035*q).toFixed(4)); w.style.setProperty('--po',(1-.45*q).toFixed(3)) });
+  const dk=$('.sec.dark'); if(dk){const r=dk.getBoundingClientRect(); dk.style.setProperty('--dp',cl((vh-r.top)/(vh+r.height)).toFixed(3));
+    dk.querySelectorAll('.fcard img').forEach((im,i)=>im.style.setProperty('--wp',cl((vh*.92-im.getBoundingClientRect().top)/(vh*.4)-i*.15).toFixed(3)))}
+  const ph=$('.app .phone'); if(ph){const r=ph.parentElement.getBoundingClientRect(); ph.style.setProperty('--ap',cl((vh-r.top)/(vh+r.height)).toFixed(3))}
+}
+let tick=0; const onS=()=>{ if(!tick){tick=1; requestAnimationFrame(()=>{tick=0; frame()})} };
+addEventListener('scroll',onS,{passive:true}); addEventListener('resize',()=>{prepMotion(document); onS()});
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.bento .card,.trust li'); if(!c) return; const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+addEventListener('popstate',()=>show(location.hash.slice(1)||'home',{scroll:true,close:true}));
+renderFinder(); crumb(true);
+prepMotion(document); frame();
+if('IntersectionObserver' in window&&!still){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target)} }),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('#fbody,.seg,.fcard,.trust li,.app .box').forEach(el=>{el.classList.add('rv'); if(el.matches('.trust li,.fcard')) el.style.transitionDelay=[...el.parentNode.children].indexOf(el)*(el.matches('li')?80:130)+'ms'; io.observe(el)});
+}
+if(location.hash.length>1) requestAnimationFrame(()=>show(location.hash.slice(1),{scroll:true,instant:true}));
+</script>
+<div style="position:fixed;left:12px;bottom:12px;z-index:45;background:#002970;color:#fff;font:500 12px/1 Inter,system-ui,sans-serif;padding:8px 12px;border-radius:99px;opacity:.92;pointer-events:none">Redesign concept by Troopod</div>
+</body>
+</html>
